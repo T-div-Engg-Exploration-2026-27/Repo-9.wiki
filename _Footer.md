@@ -1,2 +1,4 @@
 4.2 FUNCTION TREE
-<img width="1080" height="780" alt="image" src="https://github.com/user-attachments/assets/013791ca-ac29-42b8-a8fc-81fce680e76a" />
+
+<img width="940" height="679" alt="image" src="https://github.com/user-attachments/assets/ec82ca71-b2ec-4508-bef6-c7db32194ca9" />
+
