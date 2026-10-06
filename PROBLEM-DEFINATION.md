@@ -9,8 +9,8 @@
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 |------|
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-|Sl.No| Questions | Answers | objective | Functions | Constraints |
-
+|Sl.No| Questions                                           | Answers                                                                                                                                                                                        objective | Functions | Constraints |
+            |  1   | What is the primary operational goal of the device? | It provides automated, directional illumination that responds to user presence and position.
 <body>
 <!--StartFragment--><html><head><meta name="ProgId" content="Excel.Sheet"><meta name="Generator" content="Microsoft Excel 15"><style>table{mso-displayed-decimal-separator:"\.";mso-displayed-thousand-separator:"\,";}tr{mso-height-source:auto;}td{padding-top:1px;padding-right:1px;padding-left:1px;mso-ignore:padding;color:black;font-size:12.0pt;font-weight:400;font-style:normal;text-decoration:none;font-family:"Aptos Narrow", sans-serif;mso-font-charset:0;text-align:general;vertical-align:bottom;border:none;white-space:nowrap;mso-rotate:0;}</style></head><body><!--StartFragment-->
 What is the primary operational goal of the device?
