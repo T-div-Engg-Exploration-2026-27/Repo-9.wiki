@@ -4,8 +4,35 @@
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  |  sl no |questions   |  answer |objective| functions|Constraints|
-  |1|What is the primary operational goal of the device?|It provides automated, directional illumination that responds to user presence and position.|   |TRUE | |
+ <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+SL.NO | Questions | answers | Objective | Function | Constraints |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+1 | What is the primary operational goal of the device? | It provides automated, directional illumination that responds to user presence and position. |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+2 | What specific directional motions can the structure perform? | It executes smooth pan (left/right) and tilt (up/down) articulations. |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+3 | How is the physical movement actuated? | Servo motors are integrated to ensure precise and automated control of the joints. |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+4 | How does the system detect the user? | It uses proximity or motion sensors to identify human presence and direct the light accordingly. |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+5 | What are the specific lighting capabilities? | It supports variable light intensity and mixed color temperatures (warm/cool profiles). |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+6 | How does a user manually control the settings? | Through an accessible interface utilizing either tactile push-buttons or a capacitive touch screen. | TRUE | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+7 | Are there spatial limits for the overall footprint? | Yes, the base and moving arms must fit comfortably within a standard desktop workspace without obstruction. |   |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+8 | What are the geometric requirements for the light source | The lamp head must adhere to a compact circular or ring-shaped form factor | TRUE |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+9 | What are the power supply specifications? | It must operate on a rechargeable battery for portability, as well as a direct AC mains connection. |   | TRUE | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+10 | Is the design intended to be easily transported? | Yes, the structure is designed to be lightweight and compact for easy handling between rooms. | TRUE |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+11 | How is stability maintained during automated movement? | The base is weighted and dynamically balanced to prevent tipping when the mechanical arms extend. | TRUE | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+12 | Are there budget restrictions for the components? | Yes, the prototype must be built using cost-effective, readily available electronic components to keep the final price low. |   |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+13 | What materials are required for the exterior casing? | Lightweight, durable, and heat-resistant materials (like 3D-printed PLA or acrylic) to house the electronics safely. | TRUE |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+14 | How should the tracking mechanism physically respond? | The motors must adjust the angle smoothly and accurately without abrupt, jarring, or noisy motions. | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+15 | Does the system prioritize energy efficiency? | Yes, the LEDs and microcontrollers are selected for low power consumption to maximize battery life. | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+16 | How safe is the device for everyday user interaction? | All wiring is internally routed, and the motorized joints are enclosed to prevent accidental finger pinching | TRUE |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+17 | Does the mechanism require regular maintenance? | The design aims to minimize upkeep by utilizing durable, enclosed servos and friction-resistant joints | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+18 | What is the expected operating environment? | The product is designed strictly for indoor use under standard room temperature and humidity conditions. |   |   | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+19 | Is the product intended to be visually engaging? | Yes, the mechanical linkages and sleek modern exterior are designed to make the object aesthetically pleasing. | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+20 | Can the device function independently without a Wi-Fi or network connection? | Yes, all processing for sensing, tracking, and movement is handled locally on the internal microcontroller. |   | TRUE | TRUE |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
