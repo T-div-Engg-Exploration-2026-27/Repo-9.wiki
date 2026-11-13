@@ -27,3 +27,23 @@
  # side view of base
 <img width="1148" height="1083" alt="image" src="https://github.com/user-attachments/assets/def3d6f4-6fa8-419a-b347-07c8d234a292" />
 <img width="1600" height="1264" alt="image" src="https://github.com/user-attachments/assets/65772b8b-9eb4-4f46-9a1d-adb064c6f071" />
+
+
+
+# 6.2 3d modeling
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-13 231031" src="https://github.com/user-attachments/assets/cf377360-adba-47aa-8e22-96143137f5d0" />
+
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-13 231054" src="https://github.com/user-attachments/assets/245d9217-f374-4b07-9274-2464afa285ea" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-13 231106" src="https://github.com/user-attachments/assets/078c30e5-e59b-4c62-81c3-ccc8d711f0d5" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-13 231120" src="https://github.com/user-attachments/assets/8d7f443c-ea1b-436e-aca5-568d814c0633" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-13 231133" src="https://github.com/user-attachments/assets/4b85f0d7-e7ea-49d2-b9e1-ad23c42c6ad6" />
+
