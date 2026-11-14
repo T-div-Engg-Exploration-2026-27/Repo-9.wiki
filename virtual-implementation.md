@@ -55,3 +55,9 @@
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-13 231133" src="https://github.com/user-attachments/assets/4b85f0d7-e7ea-49d2-b9e1-ad23c42c6ad6" />
 
+
+
+
+# 6.3 Circuit Diagram
+<img width="1600" height="687" alt="image" src="https://github.com/user-attachments/assets/8d206620-1d2e-46d4-af6a-5811335ba0fd" />
+
