@@ -84,7 +84,7 @@
 |1      |Breadboard - half size            |Half-size solderless breadboard   |1          |
 |2      |Arduion Uno                       |ATmega328p development board      |1          |
 |3      |Neopixel ring                     |12*5050 RGBW LED's                |1          |
-|4      |lithium polymer battery           |7.4V battery                      |1          |
+|4      |lamp housing                      |enclosure/body for lamp           |1          |
 |5      |voltage regulator                 |5V regulator                      |1          |
 |6      |ceramic capacitor                 |100nf                             |1          |
 |7      |electrolytic capacitor            |1mf /50V                          |1          |
@@ -100,7 +100,6 @@
 |17     |push button                       |momentary tactile switch          |1          |
 |18     |power switch                      |on/off switch                     |1          |
 |19     |servo mounting bracket            |bracket for micro servo           |4          |
-|20     |lamp housing                      |enclosure/body for lamp           |1          |
 
 
 
