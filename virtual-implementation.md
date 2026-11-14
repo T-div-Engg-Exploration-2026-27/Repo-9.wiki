@@ -1,7 +1,6 @@
 # 6.1 2D sketches of all parts
  # head part
-<img width="1148" height="1078" alt="image" src="https://github.com/user-attachments/assets/b8de7ef2-fe96-41d7-b044-e9352dc01eb1" />
-<img width="1148" height="1276" alt="image" src="https://github.com/user-attachments/assets/e2dec0b0-4f2c-4852-981a-d1a66dbae062" />
+<img width="1204" height="1600" alt="image" src="https://github.com/user-attachments/assets/ba111d74-fb02-4f1e-a72b-022ae881e0e8" />
 
 
 # srever motor 
@@ -29,8 +28,18 @@
 <img width="1600" height="1264" alt="image" src="https://github.com/user-attachments/assets/65772b8b-9eb4-4f46-9a1d-adb064c6f071" />
 
 
+# neck joint piece A
+<img width="1204" height="1600" alt="image" src="https://github.com/user-attachments/assets/9ec4633b-bd94-4703-a250-72708efbad04" />
 
-# 6.2 3d modeling
+
+
+# neck joint piece B
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/8448f52d-9f61-44e1-826f-dd3add9a2af1" />
+
+
+
+
+# 6.2 3D modeling
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-13 231031" src="https://github.com/user-attachments/assets/cf377360-adba-47aa-8e22-96143137f5d0" />
 
