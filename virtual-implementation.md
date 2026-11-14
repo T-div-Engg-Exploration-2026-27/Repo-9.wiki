@@ -5,6 +5,8 @@
 
 # srever motor 
 <img width="1148" height="1255" alt="image" src="https://github.com/user-attachments/assets/c723f896-4f0c-4a70-9a54-e03c5f982cbc" />
+<img width="1148" height="1078" alt="image" src="https://github.com/user-attachments/assets/e67c58c1-59e0-41e0-ae62-05d42c731965" />
+<img width="1148" height="1276" alt="image" src="https://github.com/user-attachments/assets/cfc8fcdd-1cfb-4687-907f-c09fcd1abf83" />
 
 
  # bottom view
