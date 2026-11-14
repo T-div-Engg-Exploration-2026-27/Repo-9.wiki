@@ -40,7 +40,6 @@
 
 
 # 6.2 3D modeling
-
 <img width="1920" height="1080" alt="Screenshot 2026-11-13 231031" src="https://github.com/user-attachments/assets/cf377360-adba-47aa-8e22-96143137f5d0" />
 
 
