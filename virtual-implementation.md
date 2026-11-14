@@ -68,9 +68,13 @@
 
 
 
+# 6.4 flow chat
+<img width="525" height="619" alt="image" src="https://github.com/user-attachments/assets/c7f3f665-822a-411c-a4c8-7046fde256da" />
 
 
-# 6.4 Bill Of Material
+
+
+# 6.5 Bill Of Material
 
 |sl.no  |            component name        |         specification            | quantity  |
 |-------|----------------------------------|----------------------------------|-----------|
