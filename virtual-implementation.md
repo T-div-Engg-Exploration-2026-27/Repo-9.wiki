@@ -55,6 +55,9 @@
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-13 231133" src="https://github.com/user-attachments/assets/4b85f0d7-e7ea-49d2-b9e1-ad23c42c6ad6" />
 
+# final 3D model
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-14 144910" src="https://github.com/user-attachments/assets/31dce492-ee65-438a-9a59-5844cdcff244" />
 
 
 
