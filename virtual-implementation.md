@@ -39,6 +39,9 @@
 <img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/8448f52d-9f61-44e1-826f-dd3add9a2af1" />
 
 
+# side body
+<img width="845" height="1280" alt="image" src="https://github.com/user-attachments/assets/9ead25c4-098f-47b4-85a8-7020f92d5fda" />
+
 
 
 # 6.2 3D modeling
