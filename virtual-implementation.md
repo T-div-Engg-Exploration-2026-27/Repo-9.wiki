@@ -55,12 +55,42 @@
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-13 231133" src="https://github.com/user-attachments/assets/4b85f0d7-e7ea-49d2-b9e1-ad23c42c6ad6" />
 
-# final 3D model
-
-<img width="1920" height="1080" alt="Screenshot 2026-11-14 144910" src="https://github.com/user-attachments/assets/31dce492-ee65-438a-9a59-5844cdcff244" />
 
 
 
 # 6.3 Circuit Diagram
-<img width="1600" height="687" alt="image" src="https://github.com/user-attachments/assets/8d206620-1d2e-46d4-af6a-5811335ba0fd" />
+<img width="1440" height="1092" alt="image" src="https://github.com/user-attachments/assets/d25adfb6-52c0-4f03-8638-262971afde94" />
+
+
+
+
+
+# 6.4 Bill Of Material
+
+|sl.no  |            component name        |         specification            | quantity  |
+|-------|----------------------------------|----------------------------------|-----------|
+|1      |Breadboard - half size            |Half-size solderless breadboard   |1          |
+|2      |Arduion Uno                       |ATmega328p development board      |1          |
+|3      |Neopixel ring                     |12*5050 RGBW LED's                |1          |
+|4      |lithium polymer battery           |7.4V battery                      |1          |
+|5      |voltage regulator                 |5V regulator                      |1          |
+|6      |ceramic capacitor                 |100nf                             |1          |
+|7      |electrolytic capacitor            |1mf /50V                          |1          |
+|8      |9g micro servo                    |9 g micro servo                   |4          |
+|9      |USB cable A to B                  |USB A-TO-B cable                  |1          |
+10      |heat sink                         |To-220 type                       |1          |
+|11     |jumper wires pack                 |male-to-male                      |2          |
+|12     |jumper wires pack                 |male-to-female                    |1          |
+|13     |PIR motion sensor                 |HC-SR501 motion detection module  |1          |
+|14     |LED light sensor                  |photoresistor light detection     |1          |
+|15     |resistor                          |10 k ohm                          |1          |
+|16     |resistor                          |220 k ohm                         |1          |
+|17     |push button                       |momentary tactile switch          |1          |
+|18     |power switch                      |on/off switch                     |1          |
+|19     |servo mounting bracket            |bracket for micro servo           |4          |
+|20     |lamp housing                      |enclosure/body for lamp           |1          |
+
+
+
+
 
